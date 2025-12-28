@@ -1,4 +1,3 @@
-
 # Welcome to the Heart Disease Prediction System Wiki
 
 ## Project Overview
